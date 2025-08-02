@@ -1,0 +1,20 @@
+project Structures
+App
+ -Header
+ -Main
+    -Home
+      -card
+      -card
+      -card
+     -Courses
+      -Section Header
+      -courses
+      -courses
+      -Courses
+     -Reveiws
+      -Section Header
+      -Reveiw
+      -Reveiw
+      -Reveiw
+     -join Us
+-footer
