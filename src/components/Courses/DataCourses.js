@@ -3,7 +3,7 @@ import React from 'react'
 const DataCourses =[
   {
     id: 1,
-    img:"/graphic.jpg",
+    img:"/EduBridge/graphic.jpg",
     title: "Graphic Design",
     description: "Learn the principles of graphic design and how to create stunning visuals.",
     duration: "30hrs ",
@@ -16,7 +16,7 @@ const DataCourses =[
   },
   {
     id: 2,
-    img:"/web.jpg",
+    img:"/EduBridge/web.jpg",
     title: "Frontend React.js",
     description: "Master the skills needed to build modern, responsive websites.",
     duration: "40hrs",
@@ -29,7 +29,7 @@ const DataCourses =[
   },
   {
     id: 3,
-    img:"/software.jpg",
+    img:"/EduBridge/software.jpg",
     title: "Proplem Solving",
     description: "Learn the fundamentals of software development and build your own applications.",
     duration: "35hrs",
