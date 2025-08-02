@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/EduBridge/static/css/main.dcc109c6.css",
-    "main.js": "/EduBridge/static/js/main.d760eefc.js",
+    "main.js": "/EduBridge/static/js/main.659740c5.js",
     "static/js/453.8adb0212.chunk.js": "/EduBridge/static/js/453.8adb0212.chunk.js",
     "index.html": "/EduBridge/index.html",
     "main.dcc109c6.css.map": "/EduBridge/static/css/main.dcc109c6.css.map",
-    "main.d760eefc.js.map": "/EduBridge/static/js/main.d760eefc.js.map",
+    "main.659740c5.js.map": "/EduBridge/static/js/main.659740c5.js.map",
     "453.8adb0212.chunk.js.map": "/EduBridge/static/js/453.8adb0212.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dcc109c6.css",
-    "static/js/main.d760eefc.js"
+    "static/js/main.659740c5.js"
   ]
 }
